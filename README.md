@@ -73,6 +73,7 @@ On the hardware side: VLSI design, embedded C, PCB design in EasyEDA, analog pro
 - **Intern, NeevCloud**, Bengaluru (Apr – Jul 2026): flagship SaaS product, requirements to development
 - **Council member, ECHO**, SRM IST (Feb 2026 – now): founding member of the ECE technical council; I run its web platforms
 - **Top 10 finalist, FASTATHON 2026** at SRM
+- Currently reading into FPGA and ASIC design
 
 ---
 
