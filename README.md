@@ -35,6 +35,7 @@ Live air and a 24-hour forecast for any city, and a Gemini plan around the clean
 
 ### Also built
 
+- **[Wallace Tree Multiplier](https://www.linkedin.com/feed/update/urn:li:activity:7533859129577312256/):** first VLSI project, team of 3. Fast multiplier in Verilog from 3:2 carry-save compressors; I ran the RTL simulation over all 65,536 inputs
 - **SafeSlope-NER:** landslide early warning, Smart India Hackathon 2026. Team lead of 6; built the FastAPI backend with PostGIS, Redis and ESP32 telemetry
 - **[SEPS 2.0](https://github.com/ShreyashPoddar/SEPS-2.0):** capstone allocation portal for SRM, live and in use · co-built the backend
 - **[frontend-flow](https://github.com/garvitguptark/frontend-flow):** Claude Code plugin that reads a reference site's real CSS before designing from it
