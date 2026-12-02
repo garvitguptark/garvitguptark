@@ -2,6 +2,8 @@
 
 **ECE at SRM Institute of Science and Technology. Heading toward VLSI design, building across embedded systems, AI and full-stack along the way.**
 
+🌐 **Portfolio: [garvitgupta.pages.dev](https://garvitgupta.pages.dev)**, my projects as a scrollable 3D world.
+
 I like the projects where hardware and software have to meet. Most of what I know came from building things rather than reading about them: STM32 boards talking to web dashboards, backends that have to survive real sensor data, and an AI tutor that has to be right about what a student doesn't know.
 
 ---
@@ -65,7 +67,7 @@ On the hardware side: PCB design in EasyEDA, analog prototyping, AutoCAD, and VL
 - Interned at **NeevCloud**, Bengaluru.
 - Top 10 finalist, **FASTATHON 2026** at SRM.
 - Currently reading into FPGA and ASIC design.
-- Portfolio: [garvit-gupta-portfolio.netlify.app](https://garvit-gupta-portfolio.netlify.app/)
+- Portfolio: [garvitgupta.pages.dev](https://garvitgupta.pages.dev)
 
 ---
 
@@ -80,4 +82,4 @@ Everything in one folder, including my resume, VLSI Design certification and FAS
 ---
 
 **Open to internships in VLSI, embedded systems, AI and software.**  
-[LinkedIn](https://www.linkedin.com/in/garvit-gupta-437a52355/) · garvit.gupta.rk@gmail.com · Chennai, India
+[Portfolio](https://garvitgupta.pages.dev) · [LinkedIn](https://www.linkedin.com/in/garvit-gupta-437a52355/) · garvit.gupta.rk@gmail.com · Chennai, India
